@@ -1,0 +1,8 @@
+name : first_workflow
+on : push
+jobs:
+  print_message:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "Hello, this is the first workflow!"
