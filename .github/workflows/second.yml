@@ -1,7 +1,7 @@
 name : chechout lab
 on : push
 jobs: 
-  try:
+  checkout:
     runs-on: ubuntu:latest
     steps:
       - name: Checkout
