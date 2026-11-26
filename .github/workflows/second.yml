@@ -1,0 +1,12 @@
+name : chechout lab
+on : push
+jobs: 
+  chechout:
+    runs-on: ubuntu:latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+      - name: install cowsay pack
+        run: |
+          chmod +x script.sh  
+          ./script.sh
